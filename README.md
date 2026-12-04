@@ -24,7 +24,7 @@
 
 🤝 I'm always open to collaborating on exciting projects, hackathons, and open-source contributions.
 
-📧 <b>Contact:</b> <a href="mailto:howbow4305@gmail.com">howbow4305@gmail.com</a>
+📧 <b>Contact:</b> <a href="mailto:yashvinaykalyani@gmail.com">yashvinaykalyani@gmail.com</a>
 
 </div>
 
@@ -93,7 +93,7 @@
 
 <div align="center">
 
-<a href="mailto:howbow4305@gmail.com">
+<a href="mailto:yashvinaykalyani@gmail.com">
   <img src="https://skillicons.dev/icons?i=gmail" height="45" alt="Gmail"/>
 </a>
 <img width="12"/>
